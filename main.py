@@ -9,7 +9,7 @@ whitespace), writes it to /output/entry.txt, and reports the counts.
 import os
 import sys
 
-TAGLINE = "Every real x402 agent payment, counted on-chain. Corrections published, not buried."
+TAGLINE = "Every real x402 agent payment, counted on-chain, not claimed. Corrections published, never buried."
 
 OUTPUT_PATH = "/output/entry.txt"
 MAX_WORDS = 15  # strictly under this
